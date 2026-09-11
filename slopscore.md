@@ -1,5 +1,6 @@
 ---
-slopscore: 1
+slopscore: 2
+spec: https://slopscore.org/spec
 ai_generated: mostly
 human_touch: heavy
 content_rating: everyone
@@ -13,6 +14,7 @@ audience: [developers, researchers]
 data: [none]
 domain: [grounded-generation, agent-skills, evaluation]
 tags: [skills, rag, hallucination, kjv, benchmark, sermon]
+slopbucket: [research, weekend-project]
 ---
 A small comparative study. Same task three ways: pre-built reusable scripts (a skill), tools the model writes for itself from an empty folder, and pure recall from training data. Trial one is the KJV alone; trial two quotes every verse side by side in six translations. Every quote was checked character by character against the source files.
 
